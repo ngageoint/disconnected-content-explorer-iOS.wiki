@@ -6,6 +6,8 @@ The DICE App was developed at the National Geospatial-Intelligence Agency (NGA) 
 
 For questions please contact: [dice@nga.mil](mailto:dice@nga.mil) 
 
+[A selection of example reports is available here. ](https://github.com/ngageoint/disconnected-content-explorer-examples)
+
 [Privacy Policy](https://github.com/ngageoint/disconnected-content-explorer-iOS/wiki/NGA-Mobile-Application-Privacy-Policy-for-DICE)
 
 [Source Code](https://github.com/ngageoint/disconnected-content-explorer-iOS)
